@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy for AudioDeck — Adwaitham</title>
+  <meta name="description" content="Official Microsoft Store privacy policy for AudioDeck by Adwaitham." />
+  <link rel="icon" type="image/png" href="../assets/images/audiodeck-icon.png" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="../index.html" aria-label="Adwaitham Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="9" fill="#13171e" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+          <path d="M18 8.5 9.5 26.5h4.2l1.6-3.6h5.4l1.6 3.6h4.2L18 8.5Z" fill="#e8edf2"/>
+          <rect x="8.5" y="17.1" width="19" height="1.8" rx="0.9" fill="#0c0f14"/>
+          <rect x="15.7" y="15.7" width="4.6" height="4.6" rx="1.4" fill="#38a8e8"/>
+        </svg>
+        <span>Adwaitham</span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="../index.html">Home</a>
+          <a class="nav-link" href="../products.html">Products</a>
+          <a class="nav-link" href="../about.html">About</a>
+        </nav>
+
+        <button type="button" class="theme-cycle-btn" data-theme-cycle title="Theme: DARK (click to switch)" aria-label="Switch color theme">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container policy-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="index.html">Privacy</a>
+        <span>/</span>
+        <span style="color: var(--text-primary);">AudioDeck</span>
+      </nav>
+
+      <article class="chassis policy-card">
+        <span class="screw screw--tl" aria-hidden="true"></span>
+        <span class="screw screw--tr" aria-hidden="true"></span>
+        <span class="screw screw--bl" aria-hidden="true"></span>
+        <span class="screw screw--br" aria-hidden="true"></span>
+
+        <span class="eyebrow"><span class="led led--green"></span> Microsoft Store Privacy Policy</span>
+        <h1>Privacy Policy for AudioDeck</h1>
+        <div class="policy-meta">
+          <span>Effective Date: December 28, 2026</span>
+          <span>App: AudioDeck (com.audiocontroldock.app)</span>
+          <span>Developer: Adwaitham</span>
+          <span>Contact: <a href="mailto:adwaitham.tech@gmail.com" style="color: var(--accent-ink);">adwaitham.tech@gmail.com</a></span>
+        </div>
+
+        <p>
+          AudioDeck is a local-only Windows desktop utility for audio mixing, output routing, conference controls, and optional USB MIDI/serial hardware controllers. AudioDeck does not collect, transmit, sell, rent, or share personal data.
+        </p>
+
+        <h2>1. Data Collection &amp; Network Usage</h2>
+        <ul>
+          <li><strong>No data transmitted off your device:</strong> AudioDeck contains no analytics, telemetry, advertising SDKs, crash-reporting services, user accounts, or cloud servers. Its embedded WebView enforces a strict Content Security Policy restricting requests to local app assets only.</li>
+          <li><strong>No audio, video, or keystroke recording:</strong> AudioDeck never records, stores, or transmits microphone audio, speaker audio, camera frames, chat messages, or typed keystrokes.</li>
+        </ul>
+
+        <h2>2. Local Windows Information Accessed (On-Device Only)</h2>
+        <p>To provide its core functionality, AudioDeck accesses the following information <strong>strictly in memory on your PC</strong>:</p>
+        <ul>
+          <li><strong>Windows Core Audio (WASAPI):</strong> Reads playback/capture device names, volume and mute states, active audio session process names, and real-time peak amplitude meters (numeric levels only, not audio waveforms or recordings) to control volume, route apps, and power BT Guard.</li>
+          <li><strong>Visible Windows &amp; Executable Names:</strong> Periodically checks visible top-level window titles and process executable filenames solely to detect supported conferencing apps (Zoom, Microsoft Teams, Google Meet, Discord, Slack, and Webex) and let you target them from Conference Mode.</li>
+          <li><strong>Windows UI Automation (Conference Mode only):</strong> When the Conference view is active, inspects the targeted meeting window's accessible button labels and toggle states (e.g., Mute, Camera, Share Screen, Raise Hand, Chat, Participants) to display live button status. Message contents and participant details are not collected or stored.</li>
+          <li><strong>Webcam In-Use Status (Read-Only Registry Check):</strong> As a fallback when UI Automation cannot determine camera status, reads Windows' <code>HKCU\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\webcam</code> (and <code>\NonPackaged</code>) <code>LastUsedTimeStart</code> / <code>LastUsedTimeStop</code> timestamps to see whether a meeting app's camera is currently active. AudioDeck never opens the camera or captures images or video.</li>
+          <li><strong>Keyboard Shortcuts:</strong> Registers optional global hotkeys (<code>Ctrl+Shift+M</code>, <code>Ctrl+Shift+D</code>) and sends the shortcut chord for the conference button you activate to the targeted meeting window. It does not monitor or log general keyboard input.</li>
+          <li><strong>USB MIDI &amp; Serial Controllers (Optional):</strong> Communicates locally with MIDI devices or serial COM ports that you explicitly select and connect in the Controller Bridge.</li>
+        </ul>
+
+        <h2>3. Local Storage, Retention &amp; Deletion</h2>
+        <p>All preferences are stored locally on your device in <code>dock-settings.json</code> inside the app's local configuration directory. This includes:</p>
+        <ul>
+          <li>Window mode, active dock view (Mixer / Conference), floating bar position, and mic status mode</li>
+          <li>Audio scenes, channel volume/mute levels, app-to-channel routing rules, and dialogue clarity setting</li>
+          <li>BT Guard enabled state and ceiling</li>
+          <li>Conference preferences (auto-detect mode, return focus, and custom shortcut overrides)</li>
+          <li>MIDI/serial knob bindings</li>
+          <li>Theme and accent color</li>
+        </ul>
+        <p>No data is retained by the developer. You can delete all stored preferences at any time by deleting <code>dock-settings.json</code> or uninstalling AudioDeck.</p>
+
+        <h2>4. Third-Party Services &amp; Microsoft Store</h2>
+        <p>AudioDeck does not integrate with third-party data processors, analytics services, or ad networks. When you download, install, or update AudioDeck through the Microsoft Store, Microsoft may collect platform-level installation, licensing, or diagnostic data under the Microsoft Privacy Statement.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>AudioDeck does not knowingly collect personal information from anyone, including children under 13.</p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>If future versions introduce optional networked features (such as update checks or cloud sync), this policy will be updated with a new Effective Date before those features are enabled.</p>
+
+        <h2>7. Contact</h2>
+        <p>If you have questions about this Privacy Policy, contact <strong>Adwaitham</strong> at <a href="mailto:adwaitham.tech@gmail.com" style="color: var(--accent-ink);">adwaitham.tech@gmail.com</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Adwaitham. All rights reserved.</span>
+        <span class="maker-sig" tabindex="0" aria-label="Crafted with love by Gutam Naveen Kumar">
+          <span>Crafted with</span>
+          <span class="maker-heart" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </span>
+          <span>by</span>
+          <span class="maker-name"><span class="short"><span class="maker-slot-inner">GNK</span></span><span class="full"><span class="maker-slot-inner">Gutam Naveen Kumar</span></span></span>
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

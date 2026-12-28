@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Adwaitham</title>
+  <meta name="description" content="About Adwaitham: an independent creator building calm, tactile, privacy-first desk utilities for Windows and the web." />
+  <link rel="icon" type="image/png" href="assets/images/flip-clock-icon.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="index.html" aria-label="Adwaitham Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="9" fill="#13171e" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+          <path d="M18 8.5 9.5 26.5h4.2l1.6-3.6h5.4l1.6 3.6h4.2L18 8.5Z" fill="#e8edf2"/>
+          <rect x="8.5" y="17.1" width="19" height="1.8" rx="0.9" fill="#0c0f14"/>
+          <rect x="15.7" y="15.7" width="4.6" height="4.6" rx="1.4" fill="#38a8e8"/>
+        </svg>
+        <span>Adwaitham</span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Products</a>
+          <a class="nav-link" href="about.html" aria-current="page">About</a>
+        </nav>
+
+        <button type="button" class="theme-cycle-btn" data-theme-cycle title="Theme: DARK (click to switch)" aria-label="Switch color theme">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-grid-bg" style="padding-bottom: 42px;">
+      <div class="container hero-center">
+        <span class="eyebrow"><span class="led led--blue"></span> About Adwaitham</span>
+        <h1 class="hero-title" style="font-size: clamp(2.1rem, 4.6vw, 3.5rem);">
+          One quiet desk at a time.
+        </h1>
+        <p class="hero-subtitle">
+          Adwaitham is an independent software label creating calm, distraction-free desk utilities for Windows and the web — built to feel solid, respect your privacy, and stay out of your way.
+        </p>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section class="section">
+      <div class="container">
+        <div class="chassis split-panel reveal">
+          <span class="screw screw--tl" aria-hidden="true"></span>
+          <span class="screw screw--tr" aria-hidden="true"></span>
+          <span class="screw screw--bl" aria-hidden="true"></span>
+          <span class="screw screw--br" aria-hidden="true"></span>
+
+          <div>
+            <span class="eyebrow"><span class="led led--green"></span> Why Adwaitham Exists</span>
+            <h2 class="section-title">Everyday utilities shouldn't demand an account.</h2>
+            <p class="pillar-desc" style="margin-bottom: 14px; font-size: 0.98rem;">
+              Too many simple desktop tools — clocks, timers, audio mixers — have turned into bloated Electron tabs bundled with sign-in screens, telemetry pipelines, and upsell banners.
+            </p>
+            <p class="pillar-desc" style="margin-bottom: 22px; font-size: 0.98rem;">
+              Every tool released under Adwaitham starts with a different baseline: open it, use it, keep your settings locally on your PC, and enjoy crisp controls inspired by physical studio hardware.
+            </p>
+            <div class="feature-chips">
+              <span class="chip">No Accounts</span>
+              <span class="chip">No Ads</span>
+              <span class="chip">No Telemetry</span>
+              <span class="chip">No Subscriptions</span>
+            </div>
+          </div>
+
+          <div class="grid-2" style="gap: 14px;">
+            <div class="card" style="padding: 20px;">
+              <div class="tabular" style="font-size: 1.9rem; font-weight: 760; color: var(--accent-ink); line-height: 1.1;">100%</div>
+              <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 6px;">Local on-device storage &amp; execution</div>
+            </div>
+            <div class="card" style="padding: 20px;">
+              <div class="tabular" style="font-size: 1.9rem; font-weight: 760; color: var(--accent-ink); line-height: 1.1;">0</div>
+              <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 6px;">Analytics SDKs, ads, or cloud trackers</div>
+            </div>
+            <div class="card" style="padding: 20px;">
+              <div class="tabular" style="font-size: 1.9rem; font-weight: 760; color: var(--accent-ink); line-height: 1.1;">2</div>
+              <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 6px;">Flagship Windows utilities preparing for Store launch</div>
+            </div>
+            <div class="card" style="padding: 20px;">
+              <div class="tabular" style="font-size: 1.9rem; font-weight: 760; color: var(--accent-ink); line-height: 1.1;">Win 11</div>
+              <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 6px;">Lightweight native shells with tiny memory footprint</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow"><span class="led led--blue"></span> Principles</span>
+            <h2 class="section-title">How every product is built</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card pillar-card reveal">
+            <h3 class="pillar-title">Tactile Design System</h3>
+            <p class="pillar-desc">Consistent anodized gunmetal, OLED black, and light aluminum surfaces with clear LED indicators, physical depth, and effortless legibility.</p>
+          </div>
+          <div class="card pillar-card reveal">
+            <h3 class="pillar-title">Right-Sized Engineering</h3>
+            <p class="pillar-desc">Flip Clock Desk pairs zero-build web tech with a lightweight C# (.NET 8) WPF shell. AudioDeck pairs React with a dedicated Rust + WASAPI backend via Tauri v2.</p>
+          </div>
+          <div class="card pillar-card reveal">
+            <h3 class="pillar-title">Transparent Privacy</h3>
+            <p class="pillar-desc">Every Microsoft Store release includes a plain-English, verifiable privacy policy explaining exactly which local OS APIs are used and what stays on your disk.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 8px;">
+      <div class="container">
+        <div class="card reveal" style="padding: clamp(26px, 4vw, 38px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;">
+          <div>
+            <h2 class="section-title" style="margin-top: 0;">Explore the Adwaitham Lineup</h2>
+            <p class="section-lead">Browse real screenshots from Flip Clock Desk and AudioDeck.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a class="btn btn-primary" href="products.html">Browse Products</a>
+            <a class="btn btn-metal" href="privacy/index.html">Read Privacy Policies</a>
+            <a class="btn btn-ghost" href="mailto:adwaitham.tech@gmail.com">adwaitham.tech@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-link" href="index.html" style="margin-bottom: 12px;">
+            <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="32" height="32" rx="9" fill="#13171e" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+              <path d="M18 8.5 9.5 26.5h4.2l1.6-3.6h5.4l1.6 3.6h4.2L18 8.5Z" fill="#e8edf2"/>
+              <rect x="8.5" y="17.1" width="19" height="1.8" rx="0.9" fill="#0c0f14"/>
+              <rect x="15.7" y="15.7" width="4.6" height="4.6" rx="1.4" fill="#38a8e8"/>
+            </svg>
+            <span>Adwaitham</span>
+          </a>
+          <p class="pillar-desc" style="max-width: 280px;">
+            Independent creator building calm, distraction-free desk utilities for Windows and the web.
+          </p>
+          <p style="margin: 12px 0 0; font-size: 0.88rem;">
+            <a href="mailto:adwaitham.tech@gmail.com" style="color: var(--accent-ink);">adwaitham.tech@gmail.com</a>
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Products</h3>
+          <ul class="footer-links">
+            <li><a href="flip-clock-desk.html">Flip Clock Desk</a></li>
+            <li><a href="audiodeck.html">AudioDeck</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Privacy</h3>
+          <ul class="footer-links">
+            <li><a href="privacy/index.html">Privacy Overview</a></li>
+            <li><a href="privacy/flip-clock-desk.html">Flip Clock Desk Policy</a></li>
+            <li><a href="privacy/audiodeck.html">AudioDeck Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Adwaitham. All rights reserved.</span>
+        <span class="maker-sig" tabindex="0" aria-label="Crafted with love by Gutam Naveen Kumar">
+          <span>Crafted with</span>
+          <span class="maker-heart" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </span>
+          <span>by</span>
+          <span class="maker-name"><span class="short"><span class="maker-slot-inner">GNK</span></span><span class="full"><span class="maker-slot-inner">Gutam Naveen Kumar</span></span></span>
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
