@@ -339,6 +339,7 @@ select {
 .brand-wordmark-stack {
   display: inline-flex;
   flex-direction: column;
+  align-items: flex-start;
   justify-content: center;
   gap: 4px;
   line-height: 1;
@@ -346,15 +347,17 @@ select {
 
 .brand-wordmark {
   display: block;
+  width: 148.5px;
   height: 13px;
-  width: auto;
+  flex-shrink: 0;
   color: var(--text-primary);
 }
 
 .brand-tagline {
-  font-size: 0.56rem;
+  display: block;
+  font-size: 0.51rem;
   font-weight: 500;
-  letter-spacing: 0.26em;
+  letter-spacing: 0.21em;
   text-transform: uppercase;
   color: var(--text-secondary);
   line-height: 1;
@@ -363,7 +366,7 @@ select {
 
 .brand-divider {
   width: 1px;
-  height: 22px;
+  height: 24px;
   background: var(--edge-strong);
   flex-shrink: 0;
 }
@@ -384,6 +387,7 @@ select {
   width: 248px;
   max-width: 100%;
   height: auto;
+  aspect-ratio: 2450 / 680;
   color: var(--text-primary);
 }
 
@@ -1468,80 +1472,76 @@ html.has-reveal .reveal.is-visible {
 }
 
 /* ==========================================================================
-   Brand Identity & Design System Showcase (brand.html)
+   Brand Identity Showcase (brand.html)
    ========================================================================== */
 
 .brand-hero-lockup {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: clamp(32px, 5vw, 58px) clamp(20px, 4vw, 48px);
+  padding: clamp(36px, 5vw, 64px) clamp(20px, 4vw, 48px);
   color: var(--text-primary);
 }
 
 .brand-hero-lockup svg {
   width: min(100%, 720px);
   height: auto;
+  aspect-ratio: 2450 / 680;
   display: block;
 }
 
-.brand-sheet-grid {
+.logo-var-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  gap: 20px;
 }
 
-.brand-sheet-card {
+.logo-var-card {
   display: flex;
   flex-direction: column;
-  padding: 20px;
-  gap: 16px;
-}
-
-.brand-sheet-trigger {
-  display: block;
-  width: 100%;
-  padding: 0;
-  margin: 0;
-  border: 1px solid var(--edge-card);
-  border-radius: var(--radius-md);
-  background: #FFFFFF;
   overflow: hidden;
-  cursor: zoom-in;
-  transition: transform 220ms var(--ease-tactile), border-color 200ms ease, box-shadow 200ms ease;
 }
 
-.brand-sheet-trigger:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent-border);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
-}
-
-.brand-sheet-trigger img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.brand-sheet-meta {
+.logo-var-stage {
+  height: 184px;
   display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.brand-sheet-actions {
-  display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
-  margin-top: auto;
-  padding-top: 14px;
-  border-top: 1px solid var(--edge-subtle);
+  justify-content: center;
+  padding: 24px;
+  border-bottom: 1px solid var(--edge-subtle);
 }
 
-/* Color Token Swatches */
+.logo-var-split {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.logo-var-half {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-var-lockup {
+  width: min(100%, 340px);
+  height: auto;
+  aspect-ratio: 2450 / 680;
+}
+
+.logo-var-appicon {
+  width: 92px;
+  height: 92px;
+  border-radius: 20px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.logo-var-caption {
+  padding: 18px 20px;
+}
+
+/* Color Swatches */
 .swatch-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1574,23 +1574,10 @@ html.has-reveal .reveal.is-visible {
   gap: 10px;
 }
 
-.swatch-title-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
 .swatch-name {
   margin: 0;
   font-size: 0.96rem;
   font-weight: 680;
-}
-
-.swatch-contrast {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--text-muted);
 }
 
 .swatch-tokens {
@@ -1633,14 +1620,14 @@ html.has-reveal .reveal.is-visible {
   color: #15803d;
 }
 
-/* Scale Legibility Strip */
+/* Logo Usage Scale Preview */
 .scale-strip {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  padding: 26px;
+  gap: 24px;
+  padding: 28px;
 }
 
 .scale-sample {
@@ -1648,14 +1635,15 @@ html.has-reveal .reveal.is-visible {
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  min-width: 84px;
+  min-width: 92px;
 }
 
 .scale-sample-box {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 12px;
+  width: 88px;
+  height: 88px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--edge-card);
   background: var(--bg-well);
@@ -1664,38 +1652,21 @@ html.has-reveal .reveal.is-visible {
 
 .scale-sample-meta {
   text-align: center;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   color: var(--text-secondary);
   line-height: 1.4;
 }
 
-/* Construction Ratio Cards */
-.ratio-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.ratio-stat {
-  padding: 18px;
-}
-
-.ratio-value {
-  font-family: var(--font-mono);
-  font-size: 1.28rem;
-  font-weight: 700;
-  color: var(--accent-ink);
-  line-height: 1.2;
-}
-
-.ratio-label {
-  margin-top: 6px;
-  font-size: 0.82rem;
+.usage-avoid-list {
+  margin: 0;
+  padding-left: 18px;
   color: var(--text-secondary);
+  font-size: 0.86rem;
+  display: grid;
+  gap: 5px;
 }
 
-/* Download Kit */
+/* Downloads */
 .download-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1721,9 +1692,32 @@ html.has-reveal .reveal.is-visible {
 }
 
 .download-card-sub {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   color: var(--text-muted);
+}
+
+.brand-extra-links {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.brand-extra-label {
+  color: var(--text-muted);
+}
+
+.brand-extra-links a {
+  color: var(--accent-ink);
+  transition: opacity 150ms ease;
+}
+
+.brand-extra-links a:hover {
+  opacity: 0.82;
+  text-decoration: underline;
 }
 
 .copy-toast {
@@ -1752,7 +1746,6 @@ html.has-reveal .reveal.is-visible {
 
 @media (prefers-reduced-motion: reduce) {
   .copy-toast,
-  .brand-sheet-trigger,
   .copy-token-btn {
     transition: none;
   }
@@ -1766,16 +1759,12 @@ html.has-reveal .reveal.is-visible {
   .products-grid,
   .split-panel,
   .motion-grid,
-  .brand-sheet-grid {
+  .logo-var-grid {
     grid-template-columns: 1fr;
   }
 
   .swatch-grid,
   .download-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .ratio-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1828,6 +1817,7 @@ html.has-reveal .reveal.is-visible {
   }
 
   .brand-wordmark {
+    width: 131.4px;
     height: 11.5px;
   }
 
