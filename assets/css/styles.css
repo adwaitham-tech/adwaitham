@@ -4,7 +4,20 @@
    ========================================================================== */
 
 :root {
-  /* Core Surfaces â€” Anodized Gunmetal Dark (Default) */
+  /* Official Adwaitham Brand Tokens (Preset B — Locked) */
+  --brand-mono-light-fg: #000000;
+  --brand-mono-light-bg: #FFFFFF;
+  --brand-mono-dark-fg: #FFFFFF;
+  --brand-mono-dark-bg: #000000;
+  --brand-cyan: #00A0FE;
+  --brand-navy: #0B1027;
+  --brand-amber: #FE7900;
+  --brand-charcoal: #191513;
+  --brand-mint: #00E0B6;
+  --brand-deep-teal: #041316;
+  --brand-app-gradient: linear-gradient(45deg, #6B21A8 0%, #3730A3 50%, #0284C7 100%);
+
+  /* Core Surfaces — Anodized Gunmetal Dark (Default) */
   --bg-page: #0c0f14;
   --bg-page-elevated: #11151c;
   --bg-surface-top: #1c2129;
@@ -34,15 +47,18 @@
   --text-muted: #6f7c8d;
   --text-dim: #556171;
 
-  /* Signature Brand Accent â€” Ocean / Electric Blue */
-  --accent-hi: #5ec0f8;
-  --accent-mid: #2aa4ea;
-  --accent-lo: #187fc2;
-  --accent-glow: rgba(56, 168, 232, 0.38);
-  --accent-glow-soft: rgba(56, 168, 232, 0.14);
-  --accent-border: rgba(125, 203, 249, 0.48);
-  --accent-tint: rgba(56, 168, 232, 0.11);
-  --accent-ink: #6bc6fa;
+  /* Signature Brand Accent — Electric Cyan (Preset B) */
+  --accent-hi: #00A0FE;
+  --accent-mid: #0284C7;
+  --accent-lo: #0369A1;
+  --accent-btn-top: #0284C7;
+  --accent-btn-mid: #0369A1;
+  --accent-btn-lo: #075985;
+  --accent-glow: rgba(0, 160, 254, 0.36);
+  --accent-glow-soft: rgba(0, 160, 254, 0.14);
+  --accent-border: rgba(0, 160, 254, 0.48);
+  --accent-tint: rgba(0, 160, 254, 0.11);
+  --accent-ink: #00A0FE;
   --on-accent: #ffffff;
 
   /* Semantic Hardware LEDs */
@@ -143,13 +159,16 @@
   --text-secondary: #3e4c60;
   --text-muted: #5a6779;
   --text-dim: #738092;
-  --accent-mid: #1678c2;
-  --accent-lo: #0f5f9c;
-  --accent-ink: #0e63a4;
-  --accent-glow: rgba(22, 120, 194, 0.28);
-  --accent-glow-soft: rgba(22, 120, 194, 0.11);
-  --accent-border: rgba(22, 120, 194, 0.42);
-  --accent-tint: rgba(22, 120, 194, 0.09);
+  --accent-mid: #0284C7;
+  --accent-lo: #0369A1;
+  --accent-btn-top: #0369A1;
+  --accent-btn-mid: #0369A1;
+  --accent-btn-lo: #075985;
+  --accent-ink: #005B9E;
+  --accent-glow: rgba(0, 107, 184, 0.24);
+  --accent-glow-soft: rgba(0, 160, 254, 0.10);
+  --accent-border: rgba(0, 91, 158, 0.38);
+  --accent-tint: rgba(0, 160, 254, 0.08);
   --shadow-chassis:
     0 20px 44px rgba(15, 23, 42, 0.16),
     0 4px 14px rgba(15, 23, 42, 0.08),
@@ -295,23 +314,77 @@ select {
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 12px;
   font-weight: 700;
   font-size: 1.06rem;
   letter-spacing: -0.02em;
   color: var(--text-primary);
+  padding: 6px 2px;
+  margin-right: 12px;
+  flex-shrink: 0;
   transition: opacity 160ms ease;
 }
 
 .brand-link:hover {
-  opacity: 0.9;
+  opacity: 0.88;
 }
 
 .brand-mark {
   width: 30px;
   height: 30px;
   flex-shrink: 0;
-  filter: drop-shadow(0 0 10px var(--accent-glow-soft));
+  color: var(--text-primary);
+}
+
+.brand-wordmark-stack {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  line-height: 1;
+}
+
+.brand-wordmark {
+  display: block;
+  height: 13px;
+  width: auto;
+  color: var(--text-primary);
+}
+
+.brand-tagline {
+  font-size: 0.56rem;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.brand-divider {
+  width: 1px;
+  height: 22px;
+  background: var(--edge-strong);
+  flex-shrink: 0;
+}
+
+.footer-lockup-link {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: var(--text-primary);
+  transition: opacity 160ms ease;
+}
+
+.footer-lockup-link:hover {
+  opacity: 0.86;
+}
+
+.footer-lockup-svg {
+  display: block;
+  width: 248px;
+  max-width: 100%;
+  height: auto;
+  color: var(--text-primary);
 }
 
 .nav-right {
@@ -422,12 +495,12 @@ select {
 .btn-primary {
   color: var(--on-accent);
   border-color: var(--accent-border);
-  background: linear-gradient(180deg, var(--accent-hi) 0%, var(--accent-mid) 52%, var(--accent-lo) 100%);
+  background: linear-gradient(180deg, var(--accent-btn-top) 0%, var(--accent-btn-mid) 56%, var(--accent-btn-lo) 100%);
   box-shadow:
     0 6px 20px var(--accent-glow),
     0 2px 6px rgba(0, 0, 0, 0.35),
-    inset 0 1px 0 rgba(255, 255, 255, 0.36);
-  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.22);
+    inset 0 1px 0 rgba(255, 255, 255, 0.30);
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.25);
 }
 
 .btn-primary:hover {
@@ -1185,6 +1258,10 @@ kbd {
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.8);
 }
 
+.lightbox-img.is-light-sheet {
+  background: #FFFFFF;
+}
+
 .lightbox-caption {
   color: #cbd5e1;
   font-size: 0.9rem;
@@ -1391,14 +1468,315 @@ html.has-reveal .reveal.is-visible {
 }
 
 /* ==========================================================================
+   Brand Identity & Design System Showcase (brand.html)
+   ========================================================================== */
+
+.brand-hero-lockup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(32px, 5vw, 58px) clamp(20px, 4vw, 48px);
+  color: var(--text-primary);
+}
+
+.brand-hero-lockup svg {
+  width: min(100%, 720px);
+  height: auto;
+  display: block;
+}
+
+.brand-sheet-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.brand-sheet-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 16px;
+}
+
+.brand-sheet-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 1px solid var(--edge-card);
+  border-radius: var(--radius-md);
+  background: #FFFFFF;
+  overflow: hidden;
+  cursor: zoom-in;
+  transition: transform 220ms var(--ease-tactile), border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.brand-sheet-trigger:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-border);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+
+.brand-sheet-trigger img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.brand-sheet-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand-sheet-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--edge-subtle);
+}
+
+/* Color Token Swatches */
+.swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.swatch-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.swatch-preview {
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--edge-subtle);
+}
+
+.swatch-preview svg {
+  width: 58px;
+  height: 58px;
+}
+
+.swatch-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.swatch-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.swatch-name {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 680;
+}
+
+.swatch-contrast {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.swatch-tokens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.copy-token-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--edge-card);
+  background: var(--bg-well);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  cursor: pointer;
+  transition: border-color 150ms ease, color 150ms ease, background 150ms ease, transform 120ms ease;
+}
+
+.copy-token-btn:hover {
+  border-color: var(--accent-border);
+  color: var(--accent-ink);
+}
+
+.copy-token-btn:active {
+  transform: translateY(1px);
+}
+
+.copy-token-btn.is-copied {
+  border-color: rgba(34, 197, 94, 0.55);
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.12);
+}
+
+:root[data-theme='light'] .copy-token-btn.is-copied {
+  color: #15803d;
+}
+
+/* Scale Legibility Strip */
+.scale-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 26px;
+}
+
+.scale-sample {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-width: 84px;
+}
+
+.scale-sample-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--edge-card);
+  background: var(--bg-well);
+  color: var(--text-primary);
+}
+
+.scale-sample-meta {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* Construction Ratio Cards */
+.ratio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ratio-stat {
+  padding: 18px;
+}
+
+.ratio-value {
+  font-family: var(--font-mono);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--accent-ink);
+  line-height: 1.2;
+}
+
+.ratio-label {
+  margin-top: 6px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+/* Download Kit */
+.download-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.download-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 18px;
+}
+
+.download-card-info {
+  min-width: 0;
+}
+
+.download-card-title {
+  margin: 0 0 2px;
+  font-size: 0.92rem;
+  font-weight: 660;
+}
+
+.download-card-sub {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.copy-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 70px;
+  transform: translateX(-50%) translateY(10px);
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(34, 197, 94, 0.45);
+  background: var(--bg-surface-top);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  box-shadow: var(--shadow-chassis);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 250;
+  transition: opacity 160ms ease, transform 180ms var(--ease-tactile);
+}
+
+.copy-toast.is-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copy-toast,
+  .brand-sheet-trigger,
+  .copy-token-btn {
+    transition: none;
+  }
+}
+
+/* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
 
 @media (max-width: 960px) {
   .products-grid,
   .split-panel,
-  .motion-grid {
+  .motion-grid,
+  .brand-sheet-grid {
     grid-template-columns: 1fr;
+  }
+
+  .swatch-grid,
+  .download-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ratio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .gallery-grid,
@@ -1422,9 +1800,35 @@ html.has-reveal .reveal.is-visible {
   }
 }
 
+@media (max-width: 860px) {
+  .brand-tagline,
+  .brand-divider {
+    display: none;
+  }
+}
+
 @media (max-width: 680px) {
+  .swatch-grid,
+  .download-grid {
+    grid-template-columns: 1fr;
+  }
+
   .container {
     width: min(100% - 28px, var(--container-max));
+  }
+
+  .brand-link {
+    gap: 9px;
+    margin-right: 0;
+  }
+
+  .brand-mark {
+    width: 28px;
+    height: 28px;
+  }
+
+  .brand-wordmark {
+    height: 11.5px;
   }
 
   .menu-toggle-btn {

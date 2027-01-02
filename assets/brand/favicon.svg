@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Adwaitham">
+  <style>
+    .mark { fill: #000000; }
+    @media (prefers-color-scheme: dark) {
+      .mark { fill: #FFFFFF; }
+    }
+  </style>
+  <path class="mark" d="M 500 140 L 915.692 860 L 84.308 860 Z M 222.872 780 L 777.128 780 L 500 300 Z M 500 406.667 L 555.426 588 L 684.752 726.667 L 500 684 L 315.248 726.667 L 444.574 588 Z" fill-rule="evenodd" />
+</svg>

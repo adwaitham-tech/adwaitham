@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Adwaitham app icon">
+  <title>Adwaitham App Icon</title>
+  <defs>
+    <linearGradient id="adwaitham-app-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6B21A8" />
+      <stop offset="50%" stop-color="#3730A3" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="1000" rx="200" fill="url(#adwaitham-app-grad)" />
+  <g transform="translate(160, 160) scale(0.68)">
+    <path d="M 500 140 L 915.692 860 L 84.308 860 Z M 510 317.321 L 510 439.383 L 555.426 588 L 661.419 701.648 L 767.128 762.679 Z M 757.128 780 L 651.419 718.969 L 500 684 L 348.581 718.969 L 242.872 780 Z M 232.872 762.679 L 338.581 701.648 L 444.574 588 L 490 439.383 L 490 317.321 Z" fill="#FFFFFF" fill-rule="evenodd" />
+  </g>
+</svg>

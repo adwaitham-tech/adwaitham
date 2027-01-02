@@ -7,6 +7,11 @@
 
   const THEME_KEY = 'adwaitham_theme';
   const THEMES = ['dark', 'oled', 'light'];
+  const THEME_COLORS = {
+    dark: '#0B1027',
+    oled: '#000000',
+    light: '#FFFFFF',
+  };
 
   /* ------------------------------------------------------------------------
      1. Site Theme Switcher (Dark -> OLED -> Light)
@@ -18,6 +23,10 @@
       localStorage.setItem(THEME_KEY, next);
     } catch (_) {
       // Ignore storage restrictions
+    }
+    const metaTheme = document.querySelector('meta[name="theme-color"]:not([media])');
+    if (metaTheme) {
+      metaTheme.setAttribute('content', THEME_COLORS[next] || '#0B1027');
     }
     const btn = document.querySelector('[data-theme-cycle]');
     if (btn) {
@@ -119,23 +128,112 @@
       const boxImg = box.querySelector('.lightbox-img');
       const boxCap = box.querySelector('.lightbox-caption');
       const closeBtn = box.querySelector('.lightbox-close');
+      let lastTrigger = null;
 
-      const closeBox = () => box.classList.remove('open');
+      const closeBox = () => {
+        if (!box.classList.contains('open')) return;
+        box.classList.remove('open');
+        boxImg.classList.remove('is-light-sheet');
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus();
+        }
+        lastTrigger = null;
+      };
+
       closeBtn.addEventListener('click', closeBox);
       box.addEventListener('click', (e) => {
         if (e.target === box) closeBox();
       });
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && box.classList.contains('open')) closeBox();
+        if (!box.classList.contains('open')) return;
+        if (e.key === 'Escape') {
+          closeBox();
+        } else if (e.key === 'Tab') {
+          e.preventDefault();
+          closeBtn.focus();
+        }
       });
 
       zoomables.forEach((el) => {
         el.addEventListener('click', () => {
+          lastTrigger = el;
           boxImg.src = el.getAttribute('data-lightbox-src') || '';
           boxImg.alt = el.getAttribute('data-lightbox-caption') || 'Preview';
+          boxImg.classList.toggle('is-light-sheet', el.getAttribute('data-lightbox-bg') === 'light');
           boxCap.textContent = el.getAttribute('data-lightbox-caption') || '';
           box.classList.add('open');
           closeBtn.focus();
+        });
+      });
+    }
+
+    /* ----------------------------------------------------------------------
+       5. Copy-to-Clipboard Hex Tokens (with graceful fallback)
+       ---------------------------------------------------------------------- */
+    const copyBtns = document.querySelectorAll('[data-copy-hex]');
+    if (copyBtns.length) {
+      const toast = document.createElement('div');
+      toast.className = 'copy-toast';
+      toast.setAttribute('role', 'status');
+      toast.setAttribute('aria-live', 'polite');
+      document.body.appendChild(toast);
+
+      let toastTimer = null;
+      const showToast = (msg) => {
+        toast.textContent = msg;
+        toast.classList.add('is-visible');
+        window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(() => {
+          toast.classList.remove('is-visible');
+        }, 1800);
+      };
+
+      const fallbackCopy = (text) => {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try {
+          ok = document.execCommand('copy');
+        } catch (_) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        return ok;
+      };
+
+      copyBtns.forEach((btn) => {
+        const labelEl = btn.querySelector('[data-copy-label]') || btn;
+        const originalText = labelEl.textContent;
+        let resetTimer = null;
+
+        btn.addEventListener('click', () => {
+          const val = btn.getAttribute('data-copy-hex') || '';
+          const onSuccess = () => {
+            btn.classList.add('is-copied');
+            labelEl.textContent = 'Copied';
+            showToast(`Copied ${val}`);
+            window.clearTimeout(resetTimer);
+            resetTimer = window.setTimeout(() => {
+              btn.classList.remove('is-copied');
+              labelEl.textContent = originalText;
+            }, 1500);
+          };
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(val).then(onSuccess).catch(() => {
+              if (fallbackCopy(val)) onSuccess();
+              else showToast(`Copy: ${val}`);
+            });
+          } else if (fallbackCopy(val)) {
+            onSuccess();
+          } else {
+            showToast(`Copy: ${val}`);
+          }
         });
       });
     }

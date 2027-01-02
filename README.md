@@ -7,6 +7,8 @@ Static promotional website and Microsoft Store privacy policy host for **Adwaith
 - `index.html` — Home (Brand hero, featured lineup, ethos)
 - `products.html` — Products catalog (Flip Clock Desk and Auxline)
 - `about.html` — About Adwaitham (story, engineering principles, local-first commitment)
+- `brand.html` — Brand Identity showcase (Preset B lockup, master brand mark sheet, technical construction blueprint, copyable color tokens, ratios, and SVG/PNG downloads)
+- `assets/brand/` — Official Preset B brand assets (zero-dependency SVGs, favicons, app icon, OG card, 2400×1656 Brand Mark sheet, 2640×2120 Blueprint)
 - `flip-clock-desk.html` — Flip Clock Desk product page (hero app screenshot, 4 modes, 1080p screenshot gallery with lightbox, shortcuts)
 - `auxline.html` — Auxline product page (real captured screenshots of Full Dock, Movie Mode, Conference Mode, Frost, Obsidian, Floating Bar & Tray Popup)
 - `windline.html` — Windline Android offline intercom product page (16:9 hero showcase, 2 animated GIF demos, 8 portrait screenshots, specs)
