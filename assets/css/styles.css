@@ -339,7 +339,7 @@ select {
 .brand-wordmark-stack {
   display: inline-flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   justify-content: center;
   gap: 4px;
   line-height: 1;
@@ -361,6 +361,8 @@ select {
   text-transform: uppercase;
   color: var(--text-secondary);
   line-height: 1;
+  text-align: center;
+  padding-left: 0.21em;
   white-space: nowrap;
 }
 
@@ -387,7 +389,7 @@ select {
   width: 248px;
   max-width: 100%;
   height: auto;
-  aspect-ratio: 2450 / 680;
+  aspect-ratio: 2180 / 400;
   color: var(--text-primary);
 }
 
@@ -1486,7 +1488,7 @@ html.has-reveal .reveal.is-visible {
 .brand-hero-lockup svg {
   width: min(100%, 720px);
   height: auto;
-  aspect-ratio: 2450 / 680;
+  aspect-ratio: 2180 / 400;
   display: block;
 }
 
@@ -1525,9 +1527,9 @@ html.has-reveal .reveal.is-visible {
 }
 
 .logo-var-lockup {
-  width: min(100%, 340px);
+  width: min(100%, 380px);
   height: auto;
-  aspect-ratio: 2450 / 680;
+  aspect-ratio: 2180 / 400;
 }
 
 .logo-var-appicon {
