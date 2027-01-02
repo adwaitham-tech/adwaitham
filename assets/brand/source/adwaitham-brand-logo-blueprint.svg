@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1656" viewBox="0 0 2400 1656">
+<defs>
+  <pattern id="bp-grid-minor" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.75"/>
+  </pattern>
+  <pattern id="bp-grid-major" width="96" height="96" patternUnits="userSpaceOnUse">
+    <rect width="96" height="96" fill="url(#bp-grid-minor)"/>
+    <path d="M 96 0 L 0 0 0 96" fill="none" stroke="#CBD5E1" stroke-width="1.1"/>
+  </pattern>
+  <linearGradient id="bp-app-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#6B21A8"/>
+    <stop offset="48%" stop-color="#3730A3"/>
+    <stop offset="100%" stop-color="#0284C7"/>
+  </linearGradient>
+  <clipPath id="bp-zoom-clip">
+    <rect x="1378" y="232" width="540" height="414"/>
+  </clipPath>
+</defs>
+<rect x="0" y="0" width="2400" height="1656" fill="#F8FAFC"/>
+<text x="96" y="88" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="500" letter-spacing="-0.4" fill="#0F172A">ADWAITHAM — Brand Logo Blueprint (Preset B: 180° Inverted)</text>
+<text x="96" y="128" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19.5" font-weight="400" fill="#334155">Point-Down Orientation (90° Apex)   •   Ray Split 4 : 2 : 3   •   t = R/6   •   w = R/24 (t/4)   •   Tagline: DESIGN • BUILD • EVOLVE</text>
+<line x1="96" y1="148" x2="2304" y2="148" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="96" y="176" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.8" fill="#475569">01 / MASTER CONSTRUCTION GRID &amp; RADIAL GEOMETRY (POINT-DOWN 180°)</text>
+<rect x="96" y="184" width="1226" height="1002" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="97" y="185" width="1224" height="1000" fill="url(#bp-grid-major)" opacity="0.65"/>
+<circle cx="668.0" cy="606.0" r="304.00" fill="none" stroke="#0284C7" stroke-width="1.3" opacity="0.72"/>
+<circle cx="668.0" cy="606.0" r="202.67" fill="none" stroke="#0284C7" stroke-width="1.2" stroke-dasharray="7 5" opacity="0.65"/>
+<circle cx="668.0" cy="606.0" r="135.11" fill="none" stroke="#0EA5E9" stroke-width="1.1" stroke-dasharray="5 5" opacity="0.75"/>
+<circle cx="668.0" cy="606.0" r="40.53" fill="none" stroke="#4F46E5" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.8"/>
+<line x1="668.0" y1="606.0" x2="668.00" y2="940.00" stroke="#0284C7" stroke-width="1.1" opacity="0.72"/>
+<text x="668.00" y="964.00" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="14" font-weight="600" fill="#0369A1">90° (Apex)</text>
+<line x1="668.0" y1="606.0" x2="378.75" y2="439.00" stroke="#0284C7" stroke-width="1.1" opacity="0.72"/>
+<text x="364.75" y="431.00" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="14" font-weight="600" fill="#0369A1">210°</text>
+<line x1="668.0" y1="606.0" x2="957.25" y2="439.00" stroke="#0284C7" stroke-width="1.1" opacity="0.72"/>
+<text x="971.25" y="431.00" text-anchor="start" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="14" font-weight="600" fill="#0369A1">330°</text>
+<line x1="668.0" y1="606.0" x2="953.79" y2="771.00" stroke="#4F46E5" stroke-width="1.0" stroke-dasharray="5 5" opacity="0.58"/>
+<text x="965.79" y="781.00" text-anchor="start" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#4338CA">30° (Waist)</text>
+<line x1="668.0" y1="606.0" x2="382.21" y2="771.00" stroke="#4F46E5" stroke-width="1.0" stroke-dasharray="5 5" opacity="0.58"/>
+<text x="370.21" y="781.00" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#4338CA">150°</text>
+<line x1="668.0" y1="606.0" x2="668.00" y2="276.00" stroke="#4F46E5" stroke-width="1.0" stroke-dasharray="5 5" opacity="0.58"/>
+<text x="668.00" y="262.00" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#4338CA">270° (Waist Axis)</text>
+<path d="M 668.000,910.000 L 404.728,454.000 L 931.272,454.000 Z M 674.333,797.697 L 837.181,515.636 L 770.232,554.290 L 703.103,626.267 L 674.333,720.391 Z M 498.819,515.636 L 661.667,797.697 L 661.667,720.391 L 632.897,626.267 L 565.768,554.290 Z M 830.848,504.667 L 505.152,504.667 L 572.101,543.320 L 668.000,565.467 L 763.899,543.320 Z" fill="#0F172A" fill-opacity="0.14" stroke="#0F172A" stroke-width="2.6" fill-rule="nonzero"/>
+<circle cx="668.00" cy="910.00" r="4.5" fill="#0284C7"/>
+<circle cx="404.73" cy="454.00" r="4.5" fill="#0284C7"/>
+<circle cx="931.27" cy="454.00" r="4.5" fill="#0284C7"/>
+<circle cx="668.0" cy="606.0" r="5" fill="#4F46E5"/>
+<circle cx="668.0" cy="606.0" r="9" fill="none" stroke="#4F46E5" stroke-width="1.3"/>
+<rect x="562.0" y="382" width="212" height="24" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+<line x1="404.73" y1="412.00" x2="931.27" y2="412.00" stroke="#0F172A" stroke-width="1.5"/><line x1="404.73" y1="405.00" x2="404.73" y2="419.00" stroke="#0F172A" stroke-width="1.5"/><line x1="931.27" y1="405.00" x2="931.27" y2="419.00" stroke="#0F172A" stroke-width="1.5"/><text x="668.00" y="401.00" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="15.0" font-weight="600" fill="#0F172A">W = √3 · R  ≈  1.732 R</text>
+<line x1="404.73" y1="412" x2="404.73" y2="454.00" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="931.27" y1="412" x2="931.27" y2="454.00" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="136" y="668.0" width="118" height="26" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+<line x1="268.00" y1="454.00" x2="268.00" y2="910.00" stroke="#0F172A" stroke-width="1.5"/><line x1="275.00" y1="454.00" x2="261.00" y2="454.00" stroke="#0F172A" stroke-width="1.5"/><line x1="275.00" y1="910.00" x2="261.00" y2="910.00" stroke="#0F172A" stroke-width="1.5"/><text x="252.00" y="687.00" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="15.0" font-weight="600" fill="#0F172A">H = 1.500 R</text>
+<line x1="268" y1="454.00" x2="404.73" y2="454.00" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="268" y1="910.00" x2="668.00" y2="910.00" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="774.0" y="467.3" width="76" height="22" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+<line x1="766.00" y1="454.00" x2="766.00" y2="504.67" stroke="#DC2626" stroke-width="1.5"/><line x1="773.00" y1="454.00" x2="759.00" y2="454.00" stroke="#DC2626" stroke-width="1.5"/><line x1="773.00" y1="504.67" x2="759.00" y2="504.67" stroke="#DC2626" stroke-width="1.5"/><text x="779.00" y="483.33" text-anchor="start" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#DC2626">t = R/6</text>
+<line x1="708.53" y1="606.0" x2="1016" y2="598.0" stroke="#4F46E5" stroke-width="1.2"/>
+<circle cx="708.53" cy="606.0" r="3.5" fill="#4F46E5"/>
+<rect x="1020" y="582.0" width="166" height="24" rx="4" fill="#FFFFFF" fill-opacity="0.94"/>
+<text x="1028" y="599.0" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#4338CA">r_waist = 2R/15</text>
+<line x1="765.28" y1="699.77" x2="1016" y2="702.0" stroke="#0284C7" stroke-width="1.2"/>
+<circle cx="765.28" cy="699.77" r="3.5" fill="#0284C7"/>
+<rect x="1020" y="684.0" width="144" height="24" rx="4" fill="#FFFFFF" fill-opacity="0.94"/>
+<text x="1028" y="701.0" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#0369A1">r_tip = 4R/9</text>
+<line x1="781.49" y1="773.81" x2="1016" y2="812.0" stroke="#0284C7" stroke-width="1.2"/>
+<circle cx="781.49" cy="773.81" r="3.5" fill="#0284C7"/>
+<rect x="1020" y="794.0" width="136" height="24" rx="4" fill="#FFFFFF" fill-opacity="0.94"/>
+<text x="1028" y="811.0" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#0369A1">r_in = 2R/3</text>
+<line x1="874.72" y1="828.83" x2="1016" y2="872.0" stroke="#0284C7" stroke-width="1.2"/>
+<circle cx="874.72" cy="828.83" r="3.5" fill="#0284C7"/>
+<rect x="1020" y="854.0" width="240" height="24" rx="4" fill="#FFFFFF" fill-opacity="0.94"/>
+<text x="1028" y="871.0" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#0369A1">R = 1.000 (Circumradius)</text>
+<line x1="661.67" y1="758.00" x2="352" y2="842.00" stroke="#DC2626" stroke-width="1.2"/>
+<rect x="184" y="830.0" width="166" height="24" rx="4" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="344" y="847.00" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#DC2626">w = R/24 (t/4)</text>
+<text x="166" y="1028" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.5" fill="#1E293B">LINEAR RAY SPLIT ALONG 90° VERTEX AXIS   (4 : 2 : 3  =  9R/9  =  R)</text>
+<rect x="166" y="1044" width="482.67" height="36" fill="#0F172A"/>
+<rect x="648.67" y="1044" width="241.33" height="36" fill="#0284C7"/>
+<rect x="890.00" y="1044" width="362.00" height="36" fill="#64748B"/>
+<text x="407.3" y="1067" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="14" font-weight="600" fill="#FFFFFF">4 — Star Arm (4R/9)</text>
+<text x="769.3" y="1067" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="14" font-weight="600" fill="#FFFFFF">2 — Bridge (2R/9)</text>
+<text x="1071.0" y="1067" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="14" font-weight="600" fill="#FFFFFF">3 — Frame Corner (R/3)</text>
+<line x1="166.00" y1="1080" x2="166.00" y2="1092" stroke="#334155" stroke-width="1.4"/>
+<text x="166.00" y="1111" text-anchor="start" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" fill="#334155">0 (Centroid)</text>
+<line x1="648.67" y1="1080" x2="648.67" y2="1092" stroke="#334155" stroke-width="1.4"/>
+<text x="648.67" y="1111" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" fill="#334155">r_tip = 4R/9</text>
+<line x1="890.00" y1="1080" x2="890.00" y2="1092" stroke="#334155" stroke-width="1.4"/>
+<text x="890.00" y="1111" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" fill="#334155">r_in = 2R/3</text>
+<line x1="1252.00" y1="1080" x2="1252.00" y2="1092" stroke="#334155" stroke-width="1.4"/>
+<text x="1252.00" y="1111" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" fill="#334155">R = 1.000 (Apex)</text>
+<text x="1358" y="176" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.8" fill="#475569">02 / BRIDGE &amp; SHOULDER JUNCTION DETAIL (90° RAY — ENLARGED)</text>
+<rect x="1358" y="184" width="946" height="484" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="1378" y="232" width="540" height="414" fill="url(#bp-grid-minor)" stroke="#E2E8F0" stroke-width="1"/>
+<g clip-path="url(#bp-zoom-clip)">
+<path d="M 1648.000,784.000 L 1180.346,-26.000 L 2115.654,-26.000 Z M 1659.250,584.514 L 1948.519,83.486 L 1829.596,152.146 L 1710.354,280.000 L 1659.250,447.194 Z M 1347.481,83.486 L 1636.750,584.514 L 1636.750,447.194 L 1585.646,280.000 L 1466.404,152.146 Z M 1937.269,64.000 L 1358.731,64.000 L 1477.654,132.660 L 1648.000,172.000 L 1818.346,132.660 Z" fill="#0F172A" fill-opacity="0.16" stroke="#0F172A" stroke-width="2.6" fill-rule="nonzero"/>
+<line x1="1585.65" y1="280.00" x2="1648.0" y2="484.00" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="1710.35" y1="280.00" x2="1648.0" y2="484.00" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="1648.0" y1="232" x2="1648.0" y2="646" stroke="#64748B" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="1378" y1="280.00" x2="1918" y2="280.00" stroke="#4F46E5" stroke-width="1.0" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="1378" y1="447.19" x2="1918" y2="447.19" stroke="#DC2626" stroke-width="1.0" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="1378" y1="484.00" x2="1918" y2="484.00" stroke="#0284C7" stroke-width="1.0" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="1378" y1="584.51" x2="1918" y2="584.51" stroke="#0D9488" stroke-width="1.0" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="1378" y1="604.00" x2="1918" y2="604.00" stroke="#0284C7" stroke-width="1.0" stroke-dasharray="4 4" opacity="0.7"/>
+<circle cx="1636.75" cy="447.19" r="4.5" fill="#DC2626"/>
+<circle cx="1636.75" cy="584.51" r="4.5" fill="#0D9488"/>
+<circle cx="1659.25" cy="447.19" r="4.5" fill="#DC2626"/>
+<circle cx="1659.25" cy="584.51" r="4.5" fill="#0D9488"/>
+<circle cx="1648.0" cy="484.00" r="4.5" fill="#0284C7"/>
+<circle cx="1648.0" cy="604.00" r="4.5" fill="#0284C7"/>
+<rect x="1704.0" y="503.9" width="84" height="24" rx="4" fill="#FFFFFF" fill-opacity="0.95"/>
+<line x1="1636.75" y1="515.85" x2="1659.25" y2="515.85" stroke="#DC2626" stroke-width="1.5"/><line x1="1636.75" y1="508.85" x2="1636.75" y2="522.85" stroke="#DC2626" stroke-width="1.5"/><line x1="1659.25" y1="508.85" x2="1659.25" y2="522.85" stroke="#DC2626" stroke-width="1.5"/><text x="1712.00" y="520.85" text-anchor="start" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#DC2626">w = R/24</text>
+</g>
+<text x="1946" y="220" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1E293B">KEY INTERSECTION RADII</text>
+<line x1="1918" y1="280.00" x2="1940" y2="264.00" stroke="#4F46E5" stroke-width="1.2" opacity="0.8"/>
+<circle cx="1948" cy="264" r="4.5" fill="#4F46E5"/>
+<text x="1962" y="268" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#4F46E5">r_waist · cos 60° = 0.0667 R</text>
+<text x="1962" y="288" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">(waist vertex corner)</text>
+<line x1="1918" y1="447.19" x2="1940" y2="338.00" stroke="#DC2626" stroke-width="1.2" opacity="0.8"/>
+<circle cx="1948" cy="338" r="4.5" fill="#DC2626"/>
+<text x="1962" y="342" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#DC2626">r_shoulder = 0.3763 R</text>
+<text x="1962" y="362" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">(arm meets bridge ±w/2)</text>
+<line x1="1918" y1="484.00" x2="1940" y2="412.00" stroke="#0284C7" stroke-width="1.2" opacity="0.8"/>
+<circle cx="1948" cy="412" r="4.5" fill="#0284C7"/>
+<text x="1962" y="416" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#0284C7">r_tip = 4R/9 = 0.4444 R</text>
+<text x="1962" y="436" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">(phantom straight-edge tip)</text>
+<line x1="1918" y1="584.51" x2="1940" y2="486.00" stroke="#0D9488" stroke-width="1.2" opacity="0.8"/>
+<circle cx="1948" cy="486" r="4.5" fill="#0D9488"/>
+<text x="1962" y="490" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#0D9488">r_join = 0.6306 R</text>
+<text x="1962" y="510" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">(bridge meets inner wall)</text>
+<line x1="1918" y1="604.00" x2="1940" y2="560.00" stroke="#0284C7" stroke-width="1.2" opacity="0.8"/>
+<circle cx="1948" cy="560" r="4.5" fill="#0284C7"/>
+<text x="1962" y="564" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="600" fill="#0284C7">r_in = 2R/3 = 0.6667 R</text>
+<text x="1962" y="584" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">(phantom inner corner)</text>
+<text x="1378" y="218" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" fill="#64748B">Zoom R = 540 u  |  Straight segments (no Bezier curves)</text>
+<text x="1358" y="696" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.8" fill="#475569">03 / LOCKUP CLEARSPACE &amp; 180° ORIENTATION</text>
+<rect x="1358" y="704" width="946" height="482" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="1396" y="756" width="870" height="260" fill="#0284C7" fill-opacity="0.06" stroke="#0284C7" stroke-width="1.3" stroke-dasharray="6 4"/>
+<rect x="1438" y="798" width="786" height="176" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="1406" y="780" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" font-weight="600" fill="#0369A1">CLEARSPACE MARGIN: c = 0.25 H</text>
+<path d="M 1546.000,959.500 L 1461.130,812.500 L 1630.870,812.500 Z M 1548.042,923.297 L 1600.539,832.370 L 1578.956,844.830 L 1557.316,868.033 L 1548.042,898.376 Z M 1491.461,832.370 L 1543.958,923.297 L 1543.958,898.376 L 1534.684,868.033 L 1513.044,844.830 Z M 1598.497,828.833 L 1493.503,828.833 L 1515.085,841.294 L 1546.000,848.433 L 1576.915,841.294 Z" fill="#0F172A" fill-rule="nonzero"/>
+<rect x="1656" y="822" width="2.5" height="128" fill="#0F172A"/>
+<g transform="translate(1686.00,840.00) scale(0.54000)"><path d="M 48.00,0.00 L 96.00,100.00 L 79.36,100.00 L 48.00,34.66 L 16.64,100.00 L 0.00,100.00 Z" fill="#0F172A" fill-rule="evenodd"/><path d="M 114.00,0.00 L 152.00,0.00 A 50.00,50.00 0 0 1 152.00,100.00 L 114.00,100.00 Z M 129.00,15.00 L 129.00,85.00 L 152.00,85.00 A 35.00,35.00 0 0 0 152.00,15.00 Z" fill="#0F172A" fill-rule="evenodd"/><path d="M 217.00,-0.00 L 231.91,-0.00 L 251.89,74.12 L 274.86,-0.00 L 289.93,-0.00 L 312.90,74.12 L 332.87,-0.00 L 347.79,-0.00 L 320.83,100.00 L 305.84,100.00 L 282.39,24.33 L 258.95,100.00 L 243.95,100.00 Z" fill="#0F172A" fill-rule="evenodd"/><path d="M 405.79,0.00 L 453.79,100.00 L 437.15,100.00 L 405.79,34.66 L 374.42,100.00 L 357.79,100.00 Z" fill="#0F172A" fill-rule="evenodd"/><path d="M 471.79,0.00 L 486.79,0.00 L 486.79,100.00 L 471.79,100.00 Z" fill="#0F172A" fill-rule="evenodd"/><path d="M 500.79,0.00 L 588.79,0.00 L 588.79,15.00 L 552.29,15.00 L 552.29,100.00 L 537.29,100.00 L 537.29,15.00 L 500.79,15.00 Z" fill="#0F172A" fill-rule="evenodd"/><path d="M 605.79,0.00 L 620.79,0.00 L 620.79,42.50 L 678.79,42.50 L 678.79,0.00 L 693.79,0.00 L 693.79,100.00 L 678.79,100.00 L 678.79,57.50 L 620.79,57.50 L 620.79,100.00 L 605.79,100.00 Z" fill="#0F172A" fill-rule="evenodd"/><path d="M 756.79,0.00 L 804.79,100.00 L 788.15,100.00 L 756.79,34.66 L 725.42,100.00 L 708.79,100.00 Z" fill="#0F172A" fill-rule="evenodd"/><path d="M 814.79,100.00 L 834.95,-0.00 L 849.72,-0.00 L 867.64,70.70 L 885.56,-0.00 L 900.34,-0.00 L 920.50,100.00 L 905.81,100.00 L 892.19,32.46 L 875.07,100.00 L 860.22,100.00 L 843.09,32.46 L 829.48,100.00 Z" fill="#0F172A" fill-rule="evenodd"/></g>
+<text x="1803.99" y="930.00" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="400" letter-spacing="5.5" fill="#334155">DESIGN</text><circle cx="1873.24" cy="924.39" r="2.31" fill="#334155"/><text x="1934.53" y="930.00" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="400" letter-spacing="5.5" fill="#334155">BUILD</text><circle cx="1995.83" cy="924.39" r="2.31" fill="#334155"/><text x="2065.08" y="930.00" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="400" letter-spacing="5.5" fill="#334155">EVOLVE</text>
+<text x="2258" y="1038" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" fill="#475569">Wordmark cap-line = 0.36 H  •  Tagline tracked all-caps</text>
+<rect x="1396" y="1056" width="870" height="106" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="1424" y="1086" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.6" fill="#475569">ORIENTATION UPDATE</text>
+<path d="M 1460.000,1099.500 L 1485.981,1144.500 L 1434.019,1144.500 Z M 1459.375,1110.583 L 1443.304,1138.417 L 1449.911,1134.603 L 1456.536,1127.500 L 1459.375,1118.211 Z M 1476.696,1138.417 L 1460.625,1110.583 L 1460.625,1118.211 L 1463.464,1127.500 L 1470.089,1134.603 Z M 1443.929,1139.500 L 1476.071,1139.500 L 1469.464,1135.686 L 1460.000,1133.500 L 1450.536,1135.686 Z" fill="#94A3B8" fill-rule="nonzero"/>
+<text x="1504" y="1116" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#64748B">Prior (0°)</text>
+<text x="1504" y="1136" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12" fill="#94A3B8">Apex 270° (Up)</text>
+<rect x="1648" y="1105" width="88" height="32" rx="16" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+<text x="1692" y="1126" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0369A1">180° →</text>
+<path d="M 1786.000,1144.500 L 1760.019,1099.500 L 1811.981,1099.500 Z M 1786.625,1133.417 L 1802.696,1105.583 L 1796.089,1109.397 L 1789.464,1116.500 L 1786.625,1125.789 Z M 1769.304,1105.583 L 1785.375,1133.417 L 1785.375,1125.789 L 1782.536,1116.500 L 1775.911,1109.397 Z M 1802.071,1104.500 L 1769.929,1104.500 L 1776.536,1108.314 L 1786.000,1110.500 L 1795.464,1108.314 Z" fill="#0F172A" fill-rule="nonzero"/>
+<text x="1830" y="1116" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Active (180° Down)</text>
+<text x="1830" y="1136" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12" fill="#0284C7">Apex 90° • Ref Match</text>
+<rect x="2092" y="1103" width="150" height="36" rx="18" fill="#0284C7" fill-opacity="0.12" stroke="#0284C7" stroke-width="1.2"/>
+<text x="2167" y="1126" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" font-weight="600" fill="#0369A1">APPROVED SPEC</text>
+<text x="96" y="1218" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.8" fill="#475569">04 / PARAMETRIC SPECIFICATION, COLORWAY TOKENS &amp; VECTOR SCALE RULES</text>
+<rect x="96" y="1226" width="2208" height="352" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<line x1="870" y1="1250" x2="870" y2="1554" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="1584" y1="1250" x2="1584" y2="1554" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="132" y="1270" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A">PARAMETRIC EQUATIONS (R = 1.000)</text>
+<rect x="128" y="1287.0" width="708" height="25" fill="#F8FAFC"/>
+<text x="136" y="1304.0" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155">Outer frame thickness  t</text>
+<text x="430" y="1304.0" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" fill="#0369A1">R / 6</text>
+<text x="826" y="1304.0" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0F172A">0.1667 R</text>
+<text x="136" y="1333.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155">Inner circumradius  r_in</text>
+<text x="430" y="1333.5" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" fill="#0369A1">2R / 3</text>
+<text x="826" y="1333.5" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0F172A">0.6667 R</text>
+<rect x="128" y="1346.0" width="708" height="25" fill="#F8FAFC"/>
+<text x="136" y="1363.0" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155">Star tip radius  r_tip</text>
+<text x="430" y="1363.0" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" fill="#0369A1">4R / 9</text>
+<text x="826" y="1363.0" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0F172A">0.4444 R</text>
+<text x="136" y="1392.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155">Star waist radius  r_waist</text>
+<text x="430" y="1392.5" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" fill="#0369A1">2R / 15 (0.30 × r_tip)</text>
+<text x="826" y="1392.5" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0F172A">0.1333 R</text>
+<rect x="128" y="1405.0" width="708" height="25" fill="#F8FAFC"/>
+<text x="136" y="1422.0" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155">Ray bridge width  w</text>
+<text x="430" y="1422.0" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" fill="#0369A1">R / 24 (t / 4)</text>
+<text x="826" y="1422.0" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0F172A">0.0417 R</text>
+<text x="136" y="1451.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155">Shoulder join  r_shoulder</text>
+<text x="430" y="1451.5" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" fill="#0369A1">straight arm ∩ ±w/2</text>
+<text x="826" y="1451.5" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0F172A">0.3763 R</text>
+<rect x="128" y="1464.0" width="708" height="25" fill="#F8FAFC"/>
+<text x="136" y="1481.0" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155">Inner wall join  r_join</text>
+<text x="430" y="1481.0" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" fill="#0369A1">r_in − (w/2)·√3</text>
+<text x="826" y="1481.0" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0F172A">0.6306 R</text>
+<text x="136" y="1510.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155">Bounding box  W : H</text>
+<text x="430" y="1510.5" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" fill="#0369A1">√3 R : 1.500 R</text>
+<text x="826" y="1510.5" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0F172A">1.1547 : 1</text>
+<rect x="128" y="1523.0" width="708" height="25" fill="#F8FAFC"/>
+<text x="136" y="1540.0" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155">Vertex / Waist angles</text>
+<text x="430" y="1540.0" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" fill="#0369A1">90°, 210°, 330°  /  30°, 150°, 270°</text>
+<text x="826" y="1540.0" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="600" fill="#0F172A">180° rot</text>
+<text x="906" y="1270" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A">OFFICIAL COLORWAY TOKENS</text>
+<rect x="906" y="1294" width="34" height="34" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M 923.000,1320.750 L 911.742,1301.250 L 934.258,1301.250 Z M 923.271,1315.948 L 930.235,1303.886 L 927.372,1305.539 L 924.501,1308.617 L 923.271,1312.642 Z M 915.765,1303.886 L 922.729,1315.948 L 922.729,1312.642 L 921.499,1308.617 L 918.628,1305.539 Z M 929.964,1303.417 L 916.036,1303.417 L 918.899,1305.070 L 923.000,1306.017 L 927.101,1305.070 Z" fill="#000000" fill-rule="nonzero"/>
+<text x="954" y="1308" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Primary Mono</text>
+<text x="954" y="1325" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" fill="#475569">#000000 on #FFFFFF</text>
+<rect x="906" y="1338" width="34" height="34" rx="6" fill="#000000" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M 923.000,1364.750 L 911.742,1345.250 L 934.258,1345.250 Z M 923.271,1359.948 L 930.235,1347.886 L 927.372,1349.539 L 924.501,1352.617 L 923.271,1356.642 Z M 915.765,1347.886 L 922.729,1359.948 L 922.729,1356.642 L 921.499,1352.617 L 918.628,1349.539 Z M 929.964,1347.417 L 916.036,1347.417 L 918.899,1349.070 L 923.000,1350.017 L 927.101,1349.070 Z" fill="#FFFFFF" fill-rule="nonzero"/>
+<text x="954" y="1352" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Inverted Mono</text>
+<text x="954" y="1369" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" fill="#475569">#FFFFFF on #000000</text>
+<rect x="906" y="1382" width="34" height="34" rx="6" fill="#0B1027" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M 923.000,1408.750 L 911.742,1389.250 L 934.258,1389.250 Z M 923.271,1403.948 L 930.235,1391.886 L 927.372,1393.539 L 924.501,1396.617 L 923.271,1400.642 Z M 915.765,1391.886 L 922.729,1403.948 L 922.729,1400.642 L 921.499,1396.617 L 918.628,1393.539 Z M 929.964,1391.417 L 916.036,1391.417 L 918.899,1393.070 L 923.000,1394.017 L 927.101,1393.070 Z" fill="#00A0FE" fill-rule="nonzero"/>
+<text x="954" y="1396" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Electric Cyan / Navy</text>
+<text x="954" y="1413" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" fill="#475569">#00A0FE on #0B1027</text>
+<rect x="906" y="1426" width="34" height="34" rx="6" fill="#191513" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M 923.000,1452.750 L 911.742,1433.250 L 934.258,1433.250 Z M 923.271,1447.948 L 930.235,1435.886 L 927.372,1437.539 L 924.501,1440.617 L 923.271,1444.642 Z M 915.765,1435.886 L 922.729,1447.948 L 922.729,1444.642 L 921.499,1440.617 L 918.628,1437.539 Z M 929.964,1435.417 L 916.036,1435.417 L 918.899,1437.070 L 923.000,1438.017 L 927.101,1437.070 Z" fill="#FE7900" fill-rule="nonzero"/>
+<text x="954" y="1440" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Amber Orange / Charcoal</text>
+<text x="954" y="1457" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" fill="#475569">#FE7900 on #191513</text>
+<rect x="906" y="1470" width="34" height="34" rx="6" fill="#041316" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M 923.000,1496.750 L 911.742,1477.250 L 934.258,1477.250 Z M 923.271,1491.948 L 930.235,1479.886 L 927.372,1481.539 L 924.501,1484.617 L 923.271,1488.642 Z M 915.765,1479.886 L 922.729,1491.948 L 922.729,1488.642 L 921.499,1484.617 L 918.628,1481.539 Z M 929.964,1479.417 L 916.036,1479.417 L 918.899,1481.070 L 923.000,1482.017 L 927.101,1481.070 Z" fill="#00E0B6" fill-rule="nonzero"/>
+<text x="954" y="1484" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Mint Teal / Deep Teal</text>
+<text x="954" y="1501" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" fill="#475569">#00E0B6 on #041316</text>
+<rect x="906" y="1514" width="34" height="34" rx="6" fill="url(#bp-app-grad)" stroke="#CBD5E1" stroke-width="1"/>
+<path d="M 923.000,1540.750 L 911.742,1521.250 L 934.258,1521.250 Z M 923.271,1535.948 L 930.235,1523.886 L 927.372,1525.539 L 924.501,1528.617 L 923.271,1532.642 Z M 915.765,1523.886 L 922.729,1535.948 L 922.729,1532.642 L 921.499,1528.617 L 918.628,1525.539 Z M 929.964,1523.417 L 916.036,1523.417 L 918.899,1525.070 L 923.000,1526.017 L 927.101,1525.070 Z" fill="#FFFFFF" fill-rule="nonzero"/>
+<text x="954" y="1528" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Gradient App Icon</text>
+<text x="954" y="1545" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12.5" fill="#475569">#6B21A8 → #3730A3 → #0284C7</text>
+<text x="1620" y="1270" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A">VECTOR TOPOLOGY &amp; SCALE RULES</text>
+<text x="1620" y="1304" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">Compound Path:</text>
+<text x="1748" y="1304" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#475569">4 closed subpaths (CW outer + 3 CCW holes)</text>
+<text x="1620" y="1332" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">Fill Rule Safe:</text>
+<text x="1748" y="1332" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#475569">Works identically in nonzero &amp; evenodd</text>
+<text x="1620" y="1360" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">Wordmark:</text>
+<text x="1748" y="1360" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#475569">Custom geometric sans (chevron Λ, no crossbar)</text>
+<text x="1620" y="1388" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">Tagline:</text>
+<text x="1748" y="1388" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#475569">DESIGN • BUILD • EVOLVE (widely tracked)</text>
+<rect x="1620" y="1420" width="312" height="126" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<path d="M 1682.000,1516.000 L 1643.895,1450.000 L 1720.105,1450.000 Z M 1682.917,1499.746 L 1706.487,1458.921 L 1696.797,1464.516 L 1687.081,1474.933 L 1682.917,1488.557 Z M 1657.513,1458.921 L 1681.083,1499.746 L 1681.083,1488.557 L 1676.919,1474.933 L 1667.203,1464.516 Z M 1705.570,1457.333 L 1658.430,1457.333 L 1668.120,1462.928 L 1682.000,1466.133 L 1695.880,1462.928 Z" fill="#0F172A" fill-rule="nonzero"/>
+<text x="1736" y="1474" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">≥ 24 px — Connected</text>
+<text x="1736" y="1496" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">Preset B ray bridges (full / light)</text>
+<text x="1736" y="1518" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12" fill="#0284C7">4 subpaths • Point-down</text>
+<rect x="1956" y="1420" width="312" height="126" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<path d="M 2018.000,1516.000 L 1979.895,1450.000 L 2056.105,1450.000 Z M 2018.000,1501.333 L 2043.403,1457.333 L 1992.597,1457.333 Z M 2018.000,1491.556 L 2012.919,1474.933 L 2001.064,1462.222 L 2018.000,1466.133 L 2034.936,1462.222 L 2023.081,1474.933 Z" fill="#0F172A" fill-rule="nonzero"/>
+<text x="2072" y="1474" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">16 px — Unconnected</text>
+<text x="2072" y="1496" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">Floating star cutout (3 subpaths)</text>
+<text x="2072" y="1518" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="12" fill="#0284C7">3 subpaths • Point-down</text>
+<text x="1200" y="1620" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#64748B">ADWAITHAM  •  DESIGN • BUILD • EVOLVE  •  Brand Logo Blueprint — 180° Inverted Preset B (2400 × 1656 px)</text>
+</svg>
