@@ -5,15 +5,15 @@ Static promotional website and Microsoft Store privacy policy host for **Adwaith
 ## Pages
 
 - `index.html` — Home (Brand hero, featured lineup, ethos)
-- `products.html` — Products catalog (Flip Clock Desk and AudioDeck)
+- `products.html` — Products catalog (Flip Clock Desk and Auxline)
 - `about.html` — About Adwaitham (story, engineering principles, local-first commitment)
 - `flip-clock-desk.html` — Flip Clock Desk product page (hero app screenshot, 4 modes, 1080p screenshot gallery with lightbox, shortcuts)
-- `audiodeck.html` — AudioDeck product page (real captured screenshots of Full Dock, Movie Mode, Conference Mode, Frost, Obsidian, Floating Bar & Tray Popup)
+- `auxline.html` — Auxline product page (real captured screenshots of Full Dock, Movie Mode, Conference Mode, Frost, Obsidian, Floating Bar & Tray Popup)
 - `windline.html` — Windline Android offline intercom product page (16:9 hero showcase, 2 animated GIF demos, 8 portrait screenshots, specs)
 - `privacy/` — Store-ready privacy policies:
   - `privacy/index.html`
   - `privacy/flip-clock-desk.html`
-  - `privacy/audiodeck.html`
+  - `privacy/auxline.html`
   - `privacy/windline.html`
 
 ## Local Preview
@@ -32,5 +32,5 @@ python -m http.server 8080 --directory G:\Domain
 4. *(Optional custom domain)* Add a `CNAME` file containing `adwaitham.com`, configure DNS records, and enable **Enforce HTTPS**.
 5. Use these live URLs in Microsoft Partner Center:
    - Flip Clock Desk Privacy Policy: `https://<your-domain>/privacy/flip-clock-desk.html`
-   - AudioDeck Privacy Policy: `https://<your-domain>/privacy/audiodeck.html`
+   - Auxline Privacy Policy: `https://<your-domain>/privacy/auxline.html`
    - Update `sitemap.xml` with your final domain URL.

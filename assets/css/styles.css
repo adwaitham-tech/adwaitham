@@ -1328,7 +1328,7 @@ kbd {
   color: var(--accent-ink);
 }
 
-/* Smooth intrinsic-width 0fr <-> 1fr crossfade matching AudioDeck's MakerSignature */
+/* Smooth intrinsic-width 0fr <-> 1fr crossfade matching Auxline's MakerSignature */
 .maker-name .short,
 .maker-name .full {
   display: inline-grid;

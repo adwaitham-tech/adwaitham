@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy for AudioDeck — Adwaitham</title>
-  <meta name="description" content="Official Microsoft Store privacy policy for AudioDeck by Adwaitham." />
-  <link rel="icon" type="image/png" href="../assets/images/audiodeck-icon.png" />
+  <title>Privacy Policy for Auxline — Adwaitham</title>
+  <meta name="description" content="Official Microsoft Store privacy policy for Auxline by Adwaitham." />
+  <link rel="icon" type="image/png" href="../assets/images/auxline-icon.png" />
   <link rel="stylesheet" href="../assets/css/styles.css" />
   <script src="../assets/js/main.js" defer></script>
 </head>
@@ -52,7 +52,7 @@
         <span>/</span>
         <a href="index.html">Privacy</a>
         <span>/</span>
-        <span style="color: var(--text-primary);">AudioDeck</span>
+        <span style="color: var(--text-primary);">Auxline</span>
       </nav>
 
       <article class="chassis policy-card">
@@ -62,31 +62,31 @@
         <span class="screw screw--br" aria-hidden="true"></span>
 
         <span class="eyebrow"><span class="led led--green"></span> Microsoft Store Privacy Policy</span>
-        <h1>Privacy Policy for AudioDeck</h1>
+        <h1>Privacy Policy for Auxline</h1>
         <div class="policy-meta">
           <span>Effective Date: December 28, 2026</span>
-          <span>App: AudioDeck (com.audiocontroldock.app)</span>
+          <span>App: Auxline (com.auxline.app)</span>
           <span>Developer: Adwaitham</span>
           <span>Contact: <a href="mailto:adwaitham.tech@gmail.com" style="color: var(--accent-ink);">adwaitham.tech@gmail.com</a></span>
         </div>
 
         <p>
-          AudioDeck is a local-only Windows desktop utility for audio mixing, output routing, conference controls, and optional USB MIDI/serial hardware controllers. AudioDeck does not collect, transmit, sell, rent, or share personal data.
+          Auxline is a local-only Windows desktop utility for audio mixing, output routing, conference controls, and optional USB MIDI/serial hardware controllers. Auxline does not collect, transmit, sell, rent, or share personal data.
         </p>
 
         <h2>1. Data Collection &amp; Network Usage</h2>
         <ul>
-          <li><strong>No data transmitted off your device:</strong> AudioDeck contains no analytics, telemetry, advertising SDKs, crash-reporting services, user accounts, or cloud servers. Its embedded WebView enforces a strict Content Security Policy restricting requests to local app assets only.</li>
-          <li><strong>No audio, video, or keystroke recording:</strong> AudioDeck never records, stores, or transmits microphone audio, speaker audio, camera frames, chat messages, or typed keystrokes.</li>
+          <li><strong>No data transmitted off your device:</strong> Auxline contains no analytics, telemetry, advertising SDKs, crash-reporting services, user accounts, or cloud servers. Its embedded WebView enforces a strict Content Security Policy restricting requests to local app assets only.</li>
+          <li><strong>No audio, video, or keystroke recording:</strong> Auxline never records, stores, or transmits microphone audio, speaker audio, camera frames, chat messages, or typed keystrokes.</li>
         </ul>
 
         <h2>2. Local Windows Information Accessed (On-Device Only)</h2>
-        <p>To provide its core functionality, AudioDeck accesses the following information <strong>strictly in memory on your PC</strong>:</p>
+        <p>To provide its core functionality, Auxline accesses the following information <strong>strictly in memory on your PC</strong>:</p>
         <ul>
           <li><strong>Windows Core Audio (WASAPI):</strong> Reads playback/capture device names, volume and mute states, active audio session process names, and real-time peak amplitude meters (numeric levels only, not audio waveforms or recordings) to control volume, route apps, and power BT Guard.</li>
           <li><strong>Visible Windows &amp; Executable Names:</strong> Periodically checks visible top-level window titles and process executable filenames solely to detect supported conferencing apps (Zoom, Microsoft Teams, Google Meet, Discord, Slack, and Webex) and let you target them from Conference Mode.</li>
           <li><strong>Windows UI Automation (Conference Mode only):</strong> When the Conference view is active, inspects the targeted meeting window's accessible button labels and toggle states (e.g., Mute, Camera, Share Screen, Raise Hand, Chat, Participants) to display live button status. Message contents and participant details are not collected or stored.</li>
-          <li><strong>Webcam In-Use Status (Read-Only Registry Check):</strong> As a fallback when UI Automation cannot determine camera status, reads Windows' <code>HKCU\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\webcam</code> (and <code>\NonPackaged</code>) <code>LastUsedTimeStart</code> / <code>LastUsedTimeStop</code> timestamps to see whether a meeting app's camera is currently active. AudioDeck never opens the camera or captures images or video.</li>
+          <li><strong>Webcam In-Use Status (Read-Only Registry Check):</strong> As a fallback when UI Automation cannot determine camera status, reads Windows' <code>HKCU\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\webcam</code> (and <code>\NonPackaged</code>) <code>LastUsedTimeStart</code> / <code>LastUsedTimeStop</code> timestamps to see whether a meeting app's camera is currently active. Auxline never opens the camera or captures images or video.</li>
           <li><strong>Keyboard Shortcuts:</strong> Registers optional global hotkeys (<code>Ctrl+Shift+M</code>, <code>Ctrl+Shift+D</code>) and sends the shortcut chord for the conference button you activate to the targeted meeting window. It does not monitor or log general keyboard input.</li>
           <li><strong>USB MIDI &amp; Serial Controllers (Optional):</strong> Communicates locally with MIDI devices or serial COM ports that you explicitly select and connect in the Controller Bridge.</li>
         </ul>
@@ -101,13 +101,13 @@
           <li>MIDI/serial knob bindings</li>
           <li>Theme and accent color</li>
         </ul>
-        <p>No data is retained by the developer. You can delete all stored preferences at any time by deleting <code>dock-settings.json</code> or uninstalling AudioDeck.</p>
+        <p>No data is retained by the developer. You can delete all stored preferences at any time by deleting <code>dock-settings.json</code> or uninstalling Auxline.</p>
 
         <h2>4. Third-Party Services &amp; Microsoft Store</h2>
-        <p>AudioDeck does not integrate with third-party data processors, analytics services, or ad networks. When you download, install, or update AudioDeck through the Microsoft Store, Microsoft may collect platform-level installation, licensing, or diagnostic data under the Microsoft Privacy Statement.</p>
+        <p>Auxline does not integrate with third-party data processors, analytics services, or ad networks. When you download, install, or update Auxline through the Microsoft Store, Microsoft may collect platform-level installation, licensing, or diagnostic data under the Microsoft Privacy Statement.</p>
 
         <h2>5. Children's Privacy</h2>
-        <p>AudioDeck does not knowingly collect personal information from anyone, including children under 13.</p>
+        <p>Auxline does not knowingly collect personal information from anyone, including children under 13.</p>
 
         <h2>6. Changes to This Policy</h2>
         <p>If future versions introduce optional networked features (such as update checks or cloud sync), this policy will be updated with a new Effective Date before those features are enabled.</p>
